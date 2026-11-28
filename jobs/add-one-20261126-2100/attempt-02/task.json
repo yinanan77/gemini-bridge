@@ -1,0 +1,20 @@
+{
+  "acceptance": [
+    "Create JSON with answer (integer) and receipt (six digit string).",
+    "Write attempt-02 result.json with task_id, attempt, contract_sha256, status completed, summary, artifacts, tests.",
+    "Keep all previous files intact. Push only to this job branch. Reply with the task marker, answer, receipt and commit SHA."
+  ],
+  "allowed_write_paths": [
+    "examples/add-one-20261126-2100-revision.json"
+  ],
+  "attempt": 2,
+  "base_branch": "main",
+  "goal": "Revision drill: keep the first attempt intact. Add a receipt for a second example: compute 731 minus 286. Save the integer and a self-chosen six-digit receipt in the authorized artifact.",
+  "job_branch": "gpt-gemini/jobs/add-one-20261126-2100",
+  "repository": "yinanan77/gemini-bridge",
+  "schema_version": 1,
+  "task_id": "add-one-20261126-2100",
+  "contract_sha256": "53be1725ca3367d3bed60f468ff2f1df46a001a5e58228acc84607f00b339d41",
+  "task_snapshot_path": "jobs/add-one-20261126-2100/attempt-02/task.json",
+  "result_snapshot_path": "jobs/add-one-20261126-2100/attempt-02/result.json"
+}
