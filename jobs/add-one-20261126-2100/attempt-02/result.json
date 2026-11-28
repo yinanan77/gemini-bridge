@@ -1,0 +1,18 @@
+{
+  "task_id": "add-one-20261126-2100",
+  "attempt": 2,
+  "contract_sha256": "53be1725ca3367d3bed60f468ff2f1df46a001a5e58228acc84607f00b339d41",
+  "status": "completed",
+  "summary": "Verified attempt-02 task contract SHA-256, computed 731 - 286 = 445, created and validated examples/add-one-20261126-2100-revision.json with integer answer 445 and six-digit receipt 482916, and preserved all attempt-01 artifacts and main unchanged.",
+  "artifacts": [
+    "examples/add-one-20261126-2100-revision.json"
+  ],
+  "tests": [
+    {
+      "command": "python3 -c 'import hashlib, json, re; t=json.load(open(\"jobs/add-one-20261126-2100/attempt-02/task.json\")); core={k:v for k,v in t.items() if k not in (\"contract_sha256\",\"task_snapshot_path\",\"result_snapshot_path\")}; assert hashlib.sha256(json.dumps(core,sort_keys=True,separators=(\",\",\":\"),ensure_ascii=False).encode()).hexdigest()==t[\"contract_sha256\"]==\"53be1725ca3367d3bed60f468ff2f1df46a001a5e58228acc84607f00b339d41\"; a=json.load(open(\"examples/add-one-20261126-2100-revision.json\")); assert type(a[\"answer\"]) is int and a[\"answer\"]==731-286==445; assert isinstance(a[\"receipt\"],str) and re.fullmatch(r\"\\d{6}\",a[\"receipt\"]); a1=json.load(open(\"examples/add-one-20261126-2100.json\")); assert a1[\"answer\"]==2; print(\"PASS: 4/4 checks passed\")'",
+      "passed": 4,
+      "failed": 0,
+      "exit_code": 0
+    }
+  ]
+}
