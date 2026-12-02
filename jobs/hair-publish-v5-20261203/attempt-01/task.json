@@ -1,0 +1,27 @@
+{
+  "acceptance": [
+    "四个允许文件实际存在，transform/verify可在本机以--input-dir和--output-dir运行，标准库无网络子进程环境或删除操作。",
+    "plan精确列新写及7条旧删除路径、完整原文保留映射，未删除任何额外文稿/分析/原始材料。",
+    "新主文及母版演练完整保留，母版72字段未改；6混合原文+旧主逐字完整保留到历史文件。",
+    "REGISTRY保持22样本及C06思远/旧历史/批准完整稿不变，只更新v5入口来源和发布标记，原规则不再现行。",
+    "Notion计划保护旧主child tags、删除2纯规则页需主控exact confirmation、混合页只改title并加历史非规则说明完整保留。",
+    "实际跑转换和独立校验并保留首轮失败，不能只输出方案。"
+  ],
+  "allowed_write_paths": [
+    "migration-publish-20261203/TEST_REPORT.md",
+    "migration-publish-20261203/plan.json",
+    "migration-publish-20261203/transform.py",
+    "migration-publish-20261203/verify.py"
+  ],
+  "attempt": 1,
+  "base_branch": "main",
+  "contract_sha256": "60bbc6ac1e0574c4b68a8e5bd45e2561b1e2caf5afc2013a269355d3ed68b7d4",
+  "goal": "完整阅读inputs/hair-publish-20261203/BRIEF.md，此为实际发布迁移任务规格。按该BRIEF读取v5三稿/旧文档原文分片/REGISTRY/NOTION_OLD/FILE_INVENTORY，在允许目录生成标准库transform.py plan.json verify.py TEST_REPORT.md。只是生成本机发布包，不能改E-Made/Notion或inputs。用户已授权v5入库、删除旧框架日常路径但必须保全所有完整文稿与分析。你要保留原文逐字作为历史文件，原7旧框架混合6份+旧主不丢字、非现行可调用规则；纯规则只备份后由主控删除。新三文件保留完整正文仅状态链接改为发布态，演练内部身份不改为有效证据。必须实际运行transform/verify修复复验；看BRIEF中所有目标路径、Notion子页保护、字段不变量。最终按桥接result写真实测试。",
+  "job_branch": "gpt-gemini/jobs/hair-publish-v5-20261203",
+  "notes": "任务input OLD_FILES是两分片键合并，不能改输入；使用Pro现有配额，不买额度。",
+  "repository": "yinanan77/gemini-bridge",
+  "result_snapshot_path": "jobs/hair-publish-v5-20261203/attempt-01/result.json",
+  "schema_version": 1,
+  "task_id": "hair-publish-v5-20261203",
+  "task_snapshot_path": "jobs/hair-publish-v5-20261203/attempt-01/task.json"
+}
