@@ -1,0 +1,31 @@
+{
+  "acceptance": [
+    "Both reconstructed original byte streams verified; content and audio read independently."
+  ],
+  "allowed_write_paths": [
+    "examples/media-originals-20261202a.json"
+  ],
+  "attachments": [
+    {
+      "bytes": 625,
+      "extension": ".png",
+      "sha256": "dbf33a7c3cc8ad2444526e4a36e05038c2dfb293a97854c85d9a3a3f2cf210e7"
+    },
+    {
+      "bytes": 22279,
+      "extension": ".mp4",
+      "sha256": "3bd182a7f6841b6da0cbd0810bdde4ced9138774b5a848237c992ec209404f1f"
+    }
+  ],
+  "attempt": 1,
+  "base_branch": "main",
+  "contract_sha256": "fb34ec48288c74f30b9372e8f1de2c79cd7174c59810d46b9fd9fbdbbfdb2562",
+  "goal": "Independently inspect both original media. Describe shape/background, video color sequence, duration and audio signal or frequency using actual original bytes. Record how you inspected each. In the artifact also give full measured hashes and bytes for both inputs. Only synthetic materials.",
+  "job_branch": "gpt-gemini/jobs/media-originals-20261202a",
+  "repository": "yinanan77/gemini-bridge",
+  "result_snapshot_path": "jobs/media-originals-20261202a/attempt-01/result.json",
+  "schema_version": 1,
+  "task_id": "media-originals-20261202a",
+  "task_snapshot_path": "jobs/media-originals-20261202a/attempt-01/task.json"
+}
+
