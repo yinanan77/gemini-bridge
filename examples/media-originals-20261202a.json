@@ -1,0 +1,189 @@
+{
+  "task_id": "media-originals-20261202a",
+  "attempt": 1,
+  "contract_sha256": "fb34ec48288c74f30b9372e8f1de2c79cd7174c59810d46b9fd9fbdbbfdb2562",
+  "attachment_receipts": [
+    "dbf33a7c3cc8ad2444526e4a36e05038c2dfb293a97854c85d9a3a3f2cf210e7",
+    "3bd182a7f6841b6da0cbd0810bdde4ced9138774b5a848237c992ec209404f1f"
+  ],
+  "reconstructed_in_temporary_storage": true,
+  "synthetic_materials_only": true,
+  "inputs": [
+    {
+      "order": 1,
+      "kind": "image",
+      "extension": ".png",
+      "source_archive": {
+        "path": "/home/antigravity/upload/bridge-dbf33a7c3cc8ad2444526e4a36e05038c2dfb293a97854c85d9a3a3f2cf210e7-000.zip",
+        "bytes": 737,
+        "sha256": "42dd52096d42aba1e1ad50e746bfe426bb991b76a5b771751fa5637b9bde273d",
+        "entry_name": "payload",
+        "compression_method": "STORED (0)"
+      },
+      "expected_bytes": 625,
+      "measured_bytes": 625,
+      "expected_sha256": "dbf33a7c3cc8ad2444526e4a36e05038c2dfb293a97854c85d9a3a3f2cf210e7",
+      "measured_sha256": "dbf33a7c3cc8ad2444526e4a36e05038c2dfb293a97854c85d9a3a3f2cf210e7",
+      "hash_and_size_verified": true,
+      "format": {
+        "magic_hex": "89504e470d0a1a0a",
+        "file_type": "PNG image data, 144 x 96, 8-bit/color RGB, non-interlaced",
+        "width": 144,
+        "height": 96,
+        "mode": "RGB",
+        "total_pixels": 13824,
+        "distinct_rgb_colors": 2
+      },
+      "content": {
+        "summary": "A solid orange filled circle (disc) on a solid purple background.",
+        "background": {
+          "color_name": "purple",
+          "rgb": [128, 0, 128],
+          "hex": "#800080",
+          "pixel_count": 8808,
+          "coverage_pct": 63.72
+        },
+        "shape": {
+          "type": "filled circle",
+          "color_name": "orange",
+          "rgb": [255, 165, 0],
+          "hex": "#FFA500",
+          "pixel_count": 5016,
+          "coverage_pct": 36.28,
+          "bounding_box": {
+            "x_min": 30,
+            "x_max": 109,
+            "y_min": 7,
+            "y_max": 86,
+            "width": 80,
+            "height": 80
+          },
+          "diameter_px": 80,
+          "radius_px": 40,
+          "centroid_px": [69.5, 46.5],
+          "canvas_center_px": [71.5, 47.5],
+          "exact_pil_ellipse_match": {
+            "bbox": [30, 7, 109, 86],
+            "pixel_diffs": 0
+          }
+        }
+      },
+      "inspection_methods": [
+        "Extracted zip entry 'payload' directly to temporary storage (/tmp/media-originals-20261202a/) using Python zipfile and computed byte length and SHA-256 via hashlib.",
+        "Verified PNG header and format metadata using Linux 'file' and Pillow (PIL 13.0.0).",
+        "Inspected visually via direct multimodal image viewing (view_file).",
+        "Enumerated all 13,824 pixels with Pillow to verify exact RGB histogram, foreground bounding box, centroid, and 0-pixel-difference match against PIL.ImageDraw.ellipse([30, 7, 109, 86], fill=(255, 165, 0)) on (128, 0, 128)."
+      ]
+    },
+    {
+      "order": 2,
+      "kind": "video",
+      "extension": ".mp4",
+      "source_archive": {
+        "path": "/home/antigravity/upload/bridge-3bd182a7f6841b6da0cbd0810bdde4ced9138774b5a848237c992ec209404f1f-000.zip",
+        "bytes": 22391,
+        "sha256": "b019276b2bbf41d2987e8b6a285b9ae191a23dcb419b4b72eca2c1042cad92ed",
+        "entry_name": "payload",
+        "compression_method": "STORED (0)"
+      },
+      "expected_bytes": 22279,
+      "measured_bytes": 22279,
+      "expected_sha256": "3bd182a7f6841b6da0cbd0810bdde4ced9138774b5a848237c992ec209404f1f",
+      "measured_sha256": "3bd182a7f6841b6da0cbd0810bdde4ced9138774b5a848237c992ec209404f1f",
+      "hash_and_size_verified": true,
+      "container": {
+        "magic_hex": "000000206674797069736f6d00000200",
+        "file_type": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+        "major_brand": "isom",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf61.7.103",
+        "duration_seconds": 2.0,
+        "mvhd_timescale": 1000,
+        "mvhd_duration": 2000,
+        "bit_rate_bps": 89116,
+        "stream_count": 2
+      },
+      "video": {
+        "codec": "h264 (avc1, High profile, libx264)",
+        "pixel_format": "yuv420p",
+        "width": 96,
+        "height": 64,
+        "display_aspect_ratio": "3:2",
+        "frame_rate_fps": 25.0,
+        "frame_count": 50,
+        "duration_seconds": 2.0,
+        "mdhd_timescale": 12800,
+        "mdhd_duration": 25600,
+        "color_sequence": [
+          {
+            "segment": 1,
+            "color_name": "cyan",
+            "start_seconds": 0.0,
+            "end_seconds": 1.0,
+            "duration_seconds": 1.0,
+            "frame_range_0_indexed": [0, 24],
+            "frame_count": 25,
+            "decoded_rgb": [0, 255, 255],
+            "decoded_hex": "#00FFFF",
+            "frame_uniformity_pct": 100.0
+          },
+          {
+            "segment": 2,
+            "color_name": "magenta",
+            "start_seconds": 1.0,
+            "end_seconds": 2.0,
+            "duration_seconds": 1.0,
+            "frame_range_0_indexed": [25, 49],
+            "frame_count": 25,
+            "decoded_rgb": [254, 0, 253],
+            "decoded_hex": "#FE00FD",
+            "nominal_source_rgb": [255, 0, 255],
+            "nominal_source_hex": "#FF00FF",
+            "yuv420p_note": "Exact decoded RGB is (254, 0, 253) across 100% of pixels due to 8-bit yuv420p color-space quantization of pure magenta (255, 0, 255).",
+            "frame_uniformity_pct": 100.0
+          }
+        ]
+      },
+      "audio": {
+        "codec": "aac (mp4a, LC profile)",
+        "channels": 1,
+        "channel_layout": "mono",
+        "sample_rate_hz": 44100,
+        "aac_frame_count": 88,
+        "reported_stream_duration_seconds": 2.0,
+        "reported_stream_samples": 88200,
+        "decoded_pcm_samples": 89088,
+        "decoded_pcm_duration_seconds": 2.020136,
+        "trailing_aac_padding_samples": 888,
+        "signal_type": "continuous pure sine wave tone",
+        "nominal_frequency_hz": 732,
+        "measured_frequency_hz": {
+          "fft_65536pt_hann_parabolic": 731.992,
+          "fft_65536pt_peak_bin_hz": 732.129,
+          "windowed_8192pt_min_hz": 731.94,
+          "windowed_8192pt_max_hz": 732.04,
+          "zero_crossing_steady_hz": 732.13
+        },
+        "purity_and_level": {
+          "exact_732hz_sinusoid_power_fraction_mid_1s": 0.999571,
+          "fitted_732hz_amplitude_norm": 0.12475,
+          "nominal_amplitude_norm": 0.125,
+          "peak_pcm_int16": 4427,
+          "peak_dbfs": -17.39,
+          "rms_pcm_int16": 2880.91,
+          "rms_dbfs": -21.12,
+          "second_harmonic_ratio_max": 0.0001,
+          "third_harmonic_ratio_max": 0.0,
+          "tone_continuity": "Steady constant-frequency 732 Hz sine tone across the entire 0.00 s to 2.00 s interval (RMS ~2885-2925 in active 2.00 s), dropping to near-silent AAC padding (RMS 38.67) in the final 888 trailing samples after 2.00 s."
+        }
+      },
+      "inspection_methods": [
+        "Extracted zip entry 'payload' directly to temporary storage (/tmp/media-originals-20261202a/) using Python zipfile and computed byte length and SHA-256 via hashlib.",
+        "Parsed ISO BMFF/MP4 box structure (ftyp, mdat, moov, mvhd, tkhd, mdhd, stsd, stts, stsz) directly in Python and cross-checked with Linux 'file' and ffprobe.",
+        "Inspected visually and auditorily via direct multimodal video viewing (view_file).",
+        "Decoded all 50 H.264 frames via ffmpeg (-vsync 0) to PNGs in temporary storage and measured per-frame RGB distributions across all 96x64 pixels with Pillow.",
+        "Decoded the AAC audio track via ffmpeg to 16-bit signed mono PCM WAV (44100 Hz) in temporary storage and ran windowed 8192-point Hann FFT, 65536-point high-resolution Hann FFT with parabolic peak interpolation, zero-crossing rate estimation, harmonic ratio checks, and exact 732.0 Hz sinusoidal least-squares power-fraction fitting in Python."
+      ]
+    }
+  ]
+}

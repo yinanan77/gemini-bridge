@@ -1,0 +1,22 @@
+{
+  "task_id": "media-originals-20261202a",
+  "attempt": 1,
+  "contract_sha256": "fb34ec48288c74f30b9372e8f1de2c79cd7174c59810d46b9fd9fbdbbfdb2562",
+  "status": "completed",
+  "summary": "Reconstructed both original zip payloads in temporary storage, verified exact byte lengths and SHA-256 hashes against task.json, and independently inspected image, video, and audio streams. PNG (625 B, 144x96 RGB): solid orange filled circle RGB(255,165,0) (diameter 80 px, bbox x=[30,109], y=[7,86]) on solid purple background RGB(128,0,128). MP4 (22279 B, 2.00 s, H.264 96x64 @ 25 fps, 50 frames, AAC-LC mono 44100 Hz): 1.00 s solid cyan RGB(0,255,255) (frames 0-24) followed by 1.00 s solid magenta RGB(254,0,253) (frames 25-49), accompanied by a continuous pure 732 Hz sine tone (measured 731.992 Hz via 65536-pt Hann FFT, 99.957% fundamental power, RMS -21.12 dBFS).",
+  "artifacts": [
+    "examples/media-originals-20261202a.json"
+  ],
+  "attachment_receipts": [
+    "dbf33a7c3cc8ad2444526e4a36e05038c2dfb293a97854c85d9a3a3f2cf210e7",
+    "3bd182a7f6841b6da0cbd0810bdde4ced9138774b5a848237c992ec209404f1f"
+  ],
+  "tests": [
+    {
+      "command": "python3 -c 'import hashlib, json, zipfile; t=json.load(open(\"jobs/media-originals-20261202a/attempt-01/task.json\")); a=json.load(open(\"examples/media-originals-20261202a.json\")); r=json.load(open(\"jobs/media-originals-20261202a/attempt-01/result.json\")); measured=[(len(d), hashlib.sha256(d).hexdigest()) for d in (zipfile.ZipFile(\"/home/antigravity/upload/bridge-\"+att[\"sha256\"]+\"-000.zip\").read(\"payload\") for att in t[\"attachments\"])]; assert measured==[(att[\"bytes\"], att[\"sha256\"]) for att in t[\"attachments\"]]; expected_hashes=[h for _,h in measured]; assert r[\"task_id\"]==t[\"task_id\"] and r[\"attempt\"]==t[\"attempt\"] and r[\"contract_sha256\"]==t[\"contract_sha256\"] and r[\"status\"]==\"completed\"; assert r[\"artifacts\"]==t[\"allowed_write_paths\"] and r[\"attachment_receipts\"]==expected_hashes; assert a[\"attachment_receipts\"]==expected_hashes and [(x[\"measured_bytes\"], x[\"measured_sha256\"]) for x in a[\"inputs\"]]==measured; print(\"PASS: 5/5 checks passed\")'",
+      "passed": 5,
+      "failed": 0,
+      "exit_code": 0
+    }
+  ]
+}
