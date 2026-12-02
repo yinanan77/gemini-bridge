@@ -1,0 +1,32 @@
+{
+  "task_id": "hair-series-v5-20261202-audit",
+  "attempt": 1,
+  "contract_sha256": "f8905d9d873d6134edd5ca1661f4fccc4828a206cd9547d12f3ddaf81110aa1c",
+  "status": "completed",
+  "summary": "独立只读审核完成，结论：通过（作为待用户复审候选稿；必须修0项，非阻断建议5项，未验证6项；未修改任何生产正文、verify.py、checks.json或inputs）。逐项实核确认：四层结构真落实、黑桃约会6条并排对照及C08/C10/C11例外准确；C06用户确认思远排除黑桃且不与06总裁混、C09沿用原库且与C06旧同人关系待复核、六条未原片全核、历史统计冻结；黑桃非约会03-07与思远C06/温义飞动作后置/灰裤与黑色多轮各自独立，核心疑字未篡改冒充原话；MOTHER.md 18格全块与BASE_MOTHER.md字节级0-diff且补6条索引与C08-C11变式、无硬令；TRIAL.md保持豹纹主线、无新增事实、BODY锁句恰1次且尾句主干已修通；verify.py安全实跑10/10通过，另补16条独立原文锚点全通过，36条相对链接有效、inputs哈希不变。已在AUDIT.md与audit-check.json完整记录实审文件SHA-256、自检限制、5项细微建议与6项未验证声明，不宣称传播或审美有效、不发布原库。",
+  "artifacts": [
+    "series-v5-20261202/AUDIT.md",
+    "series-v5-20261202/audit-check.json"
+  ],
+  "tests": [
+    {
+      "command": "python3 series-v5-20261202/verify.py --input-dir inputs/hair-series-v5-20261202 --output-dir series-v5-20261202",
+      "passed": 10,
+      "failed": 0,
+      "unverified": 5,
+      "notes": "Read-only safety-audited execution of producer stdlib verifier (without --write-checks); all 10 automated checks and 29 source-position anchors passed."
+    },
+    {
+      "command": "independent_source_anchors_and_mother_zero_diff_check (16 independent SOURCES.json exact-slice anchors + full 18-cell MOTHER block byte-level 0-diff + 213 quote fragment scan + 36 link check)",
+      "passed": 16,
+      "failed": 0,
+      "notes": "16/16 independent source anchors (including S08, C06 L25-27, S07 seg 21-25, C08/C09/C10/C11 previews & glasses-before-reveal) passed; MOTHER 18-cell full block sha256 matched BASE_MOTHER identically; quote fragment scan flagged 1 Traditional->Simplified quote mismatch (FRAMEWORK.md L197 觉得 vs 覺得) plus L164/L58 minor observations recorded as non-blocking suggestions."
+    },
+    {
+      "command": "python3 -m json.tool series-v5-20261202/audit-check.json > /dev/null && python3 -m json.tool jobs/hair-series-v5-20261202-audit/attempt-01/result.json > /dev/null",
+      "passed": 2,
+      "failed": 0,
+      "notes": "Validated JSON syntax, SHA-256 inventory (0 mismatches across 12 files), and 48/48 local markdown links in AUDIT.md."
+    }
+  ]
+}
