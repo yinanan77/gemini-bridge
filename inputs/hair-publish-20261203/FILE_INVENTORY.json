@@ -1,0 +1,707 @@
+[
+  {
+    "path": "C端内容/C端视频全量核对与分析交接_2026-10-19.md",
+    "bytes": 5813,
+    "sha256": "e6616d52842ce83cec4e93cb5f16fa2fcf7bb5391d87e62fdfa5059344cfb02b"
+  },
+  {
+    "path": "C端内容/黑桃9独立创作体系与产出验收.md",
+    "bytes": 5537,
+    "sha256": "daa568399b583a15a928dce440b87d4e50be08c734cc1f34b1cc9f17f8ff1a2a"
+  },
+  {
+    "path": "C端内容/C端视频创作规则.md",
+    "bytes": 1896,
+    "sha256": "07aebedcf0c5aad39022e4ea90c2393332031d8d9485d696b182ded1eb1aa89c"
+  },
+  {
+    "path": "C端内容/黑桃9_两条新增视频_字幕时间轴与结尾框架.md",
+    "bytes": 3288,
+    "sha256": "86db7a230db289486c3463ff1ed2b906b8258a762040d9388da83e5c07287907"
+  },
+  {
+    "path": "C端内容/黑桃9_C端文稿素材库与深度分析.md",
+    "bytes": 21167,
+    "sha256": "3dfd7f8539033b998919163d05d93fc02f894ad8fc9d5e694ae0a602ba438190"
+  },
+  {
+    "path": "C端内容/黑桃9_七条视频_台词时间段索引.md",
+    "bytes": 11157,
+    "sha256": "39f21b5f7e5821e00d80afacb3cee1f356f06dfe29088063e5e10cf662a5e0fd"
+  },
+  {
+    "path": "C端内容/黑桃9_创作系统逆向研究_第一版.md",
+    "bytes": 5452,
+    "sha256": "a455a50103df1e43acec770b12e7a393a224f0a8d0517a385e66604334ea9bb0"
+  },
+  {
+    "path": "C端内容/C端文稿精准产出标准.md",
+    "bytes": 4050,
+    "sha256": "39253078411daff0b78af3cda0f205767285b6756172fe337d67c9a56d0178d7"
+  },
+  {
+    "path": "C端内容/C端原视频画面核验与文稿迁移_2026-10-19.md",
+    "bytes": 7157,
+    "sha256": "9245bb0420f70d0f5a95e5268df8e64e0dc9a059cfe9c9f9bc4fad2078ba900a"
+  },
+  {
+    "path": "C端内容/黑桃9_案例与视频唯一索引_2026-10-19.md",
+    "bytes": 4925,
+    "sha256": "2597de2f2ec47112a580bd321e82569beeb1d4e60ea08b40b569995d30b716f4"
+  },
+  {
+    "path": "C端内容/素材查漏补缺与独立归档_2026-10-19.md",
+    "bytes": 3757,
+    "sha256": "8c398acce86a49514f3fb60899f533a968eb7305b92516b544a3de2b087550e4"
+  },
+  {
+    "path": "C端内容/跨领域视频学习总纲.md",
+    "bytes": 3456,
+    "sha256": "46878de6fcc3e3c41b471d67f056143342e134a3e1ad0f7528c9dd8b1f80d2c8"
+  },
+  {
+    "path": "C端内容/黑桃9_C端视频创作系统_整合版_v1.md",
+    "bytes": 14263,
+    "sha256": "e73fb199cb533adb33545e8998b0d77ce96bace8f91abcb89ed682e6ad784835"
+  },
+  {
+    "path": "C端内容/黑桃9_第二轮原片核验_金角社交改造与金发参考.md",
+    "bytes": 5368,
+    "sha256": "ee3c87ab6955ff8fe5bdcc04458969f92228da4b5c5e5cbbb3bd6279dc3fc700"
+  },
+  {
+    "path": "C端内容/黑桃9_七条视频_ASR核验与结构索引_2026-10-19.md",
+    "bytes": 4847,
+    "sha256": "fe212a9aa8b56345394e23e5858fd6e799b44c49336a4ae54d6403fcf5bc5488"
+  },
+  {
+    "path": "C端内容/候选文稿/新案例_完整文稿_候选_2026-11-07.md",
+    "bytes": 1554,
+    "sha256": "87de277ca7ba03d9df6a47a4ebb4f129c0433379d50b158a84280d6b51bcfaa8"
+  },
+  {
+    "path": "C端内容/流水线输出/handoff.json",
+    "bytes": 2106,
+    "sha256": "687bf9cc73f0e9d472b8156c5546c6d1d5f7a5474c51e2e12d44f778813e0f0f"
+  },
+  {
+    "path": "C端内容/流水线输出/音画输入同步状态.md",
+    "bytes": 388,
+    "sha256": "1f5789299cc2fb2727e60c242072eb0e6e2c4746d97d3683b51fb97d141b9b74"
+  },
+  {
+    "path": "C端内容/流水线输出/最终汇总_自动草案.md",
+    "bytes": 1231,
+    "sha256": "9e2a1061f2f72f7a4dab1849b6f0fe609f443000a1a7b7d691cffc889f41414b"
+  },
+  {
+    "path": "C端内容/音画分析输入/七条视频_镜头与音频候选节点.json",
+    "bytes": 5636,
+    "sha256": "8e02f799a30e6f3c80f00d79d914c4b4f139a551b2d0b2c376e9683a7384ee28"
+  },
+  {
+    "path": "C端内容/音画分析输入/黑桃9_七条视频_同步索引.md",
+    "bytes": 883,
+    "sha256": "7d16aee89919b01c4fb5ceec0e7f32aca1a132b266180a8ade64ffdb9a440605"
+  },
+  {
+    "path": "C端内容/数据复盘/2026-10-21_抖音C端四条作品_数据与视频诊断.md",
+    "bytes": 25916,
+    "sha256": "afd181a1363ccd345f8598e9295452af4168e7bae0beef99a5cea10773747ab0"
+  },
+  {
+    "path": "C端内容/成品文稿/害羞男生_浅金发形象改造_最终定稿.md",
+    "bytes": 1899,
+    "sha256": "791c822e6a38cecd9bfba05c71448e1d15f094661d4851dc55b73b06d188957d"
+  },
+  {
+    "path": "C端内容/成品文稿/乖巧男生_慵懒卷发改造_最终定稿_2026-10-23.md",
+    "bytes": 12536,
+    "sha256": "8af3597544324aa29ae622cdc45feea5ed34457e211c249b11936aaea20b72e8"
+  },
+  {
+    "path": "C端内容/成品文稿/害羞男生_浅金发形象改造_当前工作版本_2026-10-19.md",
+    "bytes": 1421,
+    "sha256": "49bdb37bf1b7b47be5304437f2775971d15931ee9b7ea0262e6ce8a265ad7454"
+  },
+  {
+    "path": "C端内容/成品文稿/小轩_斯文败类_最终定稿与成片复盘_2026-10-31.md",
+    "bytes": 7760,
+    "sha256": "24e610023e80eecf6e7dabc2babd1143d29a1505944ae13e8ff473839635b320"
+  },
+  {
+    "path": "C端内容/视频学习/2026-10-21_思远五条视频_脚本逻辑与画面分工研究.md",
+    "bytes": 24883,
+    "sha256": "3fadf9be2caef6140da5b02b9f342a033197763610deb66bc1bcc8070c91b974"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000070178.json",
+    "bytes": 27362,
+    "sha256": "a246775172da5f44b37cfc1344b450b4b0733fcd975f5cb6f95d8de4d0ec08b5"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000069734(2).json",
+    "bytes": 24667,
+    "sha256": "c5cfa7b7fd52e6a2d0e37671b3e89ed42c2f2e3ca3d44e9b2d90f4f740c28435"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000070184.json",
+    "bytes": 37752,
+    "sha256": "c0424bb7edd01cb0125a20d613182b915867781e15b59a884e0438b25d6bbecc"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000070192.json",
+    "bytes": 44382,
+    "sha256": "658f579929d42d18a82fa9db43761d8650dc31a5224af9342478a0a29b534988"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000070178.txt",
+    "bytes": 1247,
+    "sha256": "191c02f4415812350c424e327f3df8124580ac81121be43efec1abd2602ad1d6"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000070192.txt",
+    "bytes": 1944,
+    "sha256": "962a8c1c01ec145d2a270e799eea57b8ecbd0b626ec412f53d6a2edd09d69b8e"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000070184.txt",
+    "bytes": 1772,
+    "sha256": "92d675446a75c27e453bf848ae8ea4d8178add87e4bc09e34c80c9dab1a35f57"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000069734(2).txt",
+    "bytes": 1083,
+    "sha256": "66b4bb5f6b64bd111e67a1489b643551dafc392a87ff209ff05e4c0b67ad8f32"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000066867.txt",
+    "bytes": 1191,
+    "sha256": "4bc92cdfe3f68a0cccb61d30d674bb954cca57224bd86c01699e82f3def234be"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000070202(1).txt",
+    "bytes": 1114,
+    "sha256": "ec1b25c67b35fe72a253e536ff554feade38ea50af01c7b1584067e6a9e969e3"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000070182.json",
+    "bytes": 26398,
+    "sha256": "19eca6eb7e161b1b1971040e49fb92e63df092332fac311a9f678298d4417190"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000066867.json",
+    "bytes": 26732,
+    "sha256": "dacf19c2d2b30ac1d169c938afce75af49e41eae7fff841af07aef9010692745"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000070182.txt",
+    "bytes": 1167,
+    "sha256": "a0a62800ce46470aec03c416677f9596fa046e597ee32c6dc6a511fa42325d00"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR/1000070202(1).json",
+    "bytes": 29263,
+    "sha256": "73a8baa6f3aa4dbbf81801e9a3382607b6c00bea6fee7090d0c7cd2abb9134c3"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000070178.json",
+    "bytes": 27426,
+    "sha256": "92418e0396acaa248ab2c485adfb3f06febc65c45f573932457c1b075cacc6e4"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000069734(2).json",
+    "bytes": 23789,
+    "sha256": "f5d60f2ff3b045082ae3ddee74f7a8bccd134a2b56acdd82144dcf0a3c409f9b"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000070184.json",
+    "bytes": 37126,
+    "sha256": "d8f0788013b8b3e46f33856e491b72f6eaee655dde0f2832976ccf4609bfcdfb"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000070192.json",
+    "bytes": 44608,
+    "sha256": "ada0fb5c2ce4f1c5dcd5df2150afe7c4bbfd086ecbe32aa85cb243891271573a"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000070178.txt",
+    "bytes": 1248,
+    "sha256": "6a8822080c65f4f2e1d822287b44b09297c75b12f24f8aeca68527edadaf1399"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000070192.txt",
+    "bytes": 1973,
+    "sha256": "7130c0aa15c28b20e665299633af5b61235cf73f4bb9945eb841d1b5bbaeebe0"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000070184.txt",
+    "bytes": 1626,
+    "sha256": "0b3b87b0f0170b6121a10d41464d7abfa96833c81051296fa504acd616273b18"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000069734(2).txt",
+    "bytes": 962,
+    "sha256": "883ecbb26e9a32a9b3fa5306084dc5cd8d098f82116057c029ca2386457d8cbe"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000066867.txt",
+    "bytes": 1148,
+    "sha256": "fd78c07292343367bf008cb1cf16bf2fba9e4e1587399db6316bd0cd352b65d8"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000070202(1).txt",
+    "bytes": 1383,
+    "sha256": "09d9055b2383c8d4bfc28cbc959b8bf7a0d192271d0b8a4effd2a9fa81a88783"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000070182.json",
+    "bytes": 23294,
+    "sha256": "dfe4ee7c866f387fedf6c5cc34186e8fc3bbf68e22e1dd93960fc34264a56ed2"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000066867.json",
+    "bytes": 26405,
+    "sha256": "a2db250c580be4143a3bef69f56bacdb2211f253910cf342500fd07b80b8b33b"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000070182.txt",
+    "bytes": 862,
+    "sha256": "e7a38bb7df272a3a3d150eddf22eb6cf19dcd8fb4513e30d4eaa6ab612bb6de9"
+  },
+  {
+    "path": "C端内容/逐字稿_ASR_增强版/1000070202(1).json",
+    "bytes": 31032,
+    "sha256": "eb1c9d71231c80914ad7e6ab0ebba5a7a20e68b9b05133900817020bf9e84145"
+  },
+  {
+    "path": "C端内容/创作系统/全库资料索引_2026-11-08.json",
+    "bytes": 75541,
+    "sha256": "0b64b6767fb8f444e6dee669efd42b6332c5210d1ec0a64ce9188b163cc58ec7"
+  },
+  {
+    "path": "C端内容/创作系统/黑桃9与思远_22版本_段落措辞与衔接补研究_2026-11-04.md",
+    "bytes": 64647,
+    "sha256": "01ac7dc16f4eee0e6adc6ea46aecd5bfe21e7262caf110bb6601f4d26f987a78"
+  },
+  {
+    "path": "C端内容/创作系统/2026-10-26_参考视频补核证据.json",
+    "bytes": 330955,
+    "sha256": "b4c0183b1da9de36c78d9153c0f73da26f64975ff1bf2d67f443f6b726e08f6a"
+  },
+  {
+    "path": "C端内容/创作系统/全库核查与调用修复_2026-11-08.md",
+    "bytes": 3912,
+    "sha256": "083385077a2132996a0e4474e98762fdfb20d826257b36ae5d9525b0edf45f4b"
+  },
+  {
+    "path": "C端内容/创作系统/黑桃11版本_跨案例复核证据与检验_2026-11-01.md",
+    "bytes": 112102,
+    "sha256": "35ba9c96b6d8deb8f9311c261964129bba2fde485c70acfd2770c73da4809c30"
+  },
+  {
+    "path": "C端内容/创作系统/作者归属与系列索引.md",
+    "bytes": 6514,
+    "sha256": "a34b5656294231309a18a7d0ecd215c4b9328f5c184b61ee4dc1b4fa5f48a546"
+  },
+  {
+    "path": "C端内容/创作系统/黑桃9_C端统一创作系统_V2.1_九条证据版.md",
+    "bytes": 85365,
+    "sha256": "2f9113bdd5fbd8668d99372c6964e6de8e5897119803de27746b4f89e91de3c2"
+  },
+  {
+    "path": "C端内容/创作系统/黑桃9_C端统一创作系统_V2.md",
+    "bytes": 3911,
+    "sha256": "3d48f6d4b72372005bd22254f262b3659f6f1face816d49b6eed8b492ff83db9"
+  },
+  {
+    "path": "C端内容/创作系统/调用清单.json",
+    "bytes": 24215,
+    "sha256": "4037188d5b53f4d98e63bc15786172bffc23c9b0ead0f2ed67e8fb73ccc25e08"
+  },
+  {
+    "path": "C端内容/创作系统/黑桃9_第10与11条_逐句画面与逻辑分析_2026-10-29.md",
+    "bytes": 30577,
+    "sha256": "aa11653c33e65b2295a123f5ac6bc52a481a5178580ac8a474cc3c797cd3e5b9"
+  },
+  {
+    "path": "C端内容/创作系统/C端统一创作系统.md",
+    "bytes": 43972,
+    "sha256": "c0cf1b0c5e149cae8701fc876eb220c88d589680f82a5ae070ffefb46e5c68eb"
+  },
+  {
+    "path": "C端内容/创作纠错记录/2026-10-19_设计到揭晓的衔接_纠错复盘.md",
+    "bytes": 4147,
+    "sha256": "ca9db3cba3c823c43c57953c8bb21b99670673893ccb5f9b79dce2393aa0641b"
+  },
+  {
+    "path": "C端内容/创作纠错记录/2026-10-19_浅金发案例_设计到揭晓的衔接纠错.md",
+    "bytes": 2586,
+    "sha256": "bc86bd126c33bc858bda404b63498e3192d3f192f1df8846c5f0ab3f2d3013d6"
+  },
+  {
+    "path": "C端内容/创作纠错记录/2026-10-19_成品整体表达_第二轮纠错.md",
+    "bytes": 4018,
+    "sha256": "9477a493e15dfc4da15688a6fcc3479cd46e49c4c3cfb33b2eb6a9a1656133c1"
+  },
+  {
+    "path": "C端内容/创作纠错记录/2026-10-19_逐次纠错审计索引_23项.md",
+    "bytes": 5147,
+    "sha256": "78efbfe8c4ba2a8d38e53ac17de5b3da5cc99945d2816b3b053d95d5fb0c3afd"
+  },
+  {
+    "path": "C端内容/流水线输出/校订稿/1000070178.txt",
+    "bytes": 1248,
+    "sha256": "6a8822080c65f4f2e1d822287b44b09297c75b12f24f8aeca68527edadaf1399"
+  },
+  {
+    "path": "C端内容/流水线输出/校订稿/1000070192.txt",
+    "bytes": 1973,
+    "sha256": "7130c0aa15c28b20e665299633af5b61235cf73f4bb9945eb841d1b5bbaeebe0"
+  },
+  {
+    "path": "C端内容/流水线输出/校订稿/1000070184.txt",
+    "bytes": 1626,
+    "sha256": "39268070516448a06d7dd5887c3cf1e49d975247b9a177128e4766536e0f033e"
+  },
+  {
+    "path": "C端内容/流水线输出/校订稿/1000069734(2).txt",
+    "bytes": 962,
+    "sha256": "883ecbb26e9a32a9b3fa5306084dc5cd8d098f82116057c029ca2386457d8cbe"
+  },
+  {
+    "path": "C端内容/流水线输出/校订稿/1000066867.txt",
+    "bytes": 1148,
+    "sha256": "951bdc061633e0ea3a5992aa2dbebec9544731ec43441ba455aeefa41a3dcad6"
+  },
+  {
+    "path": "C端内容/流水线输出/校订稿/1000070202(1).txt",
+    "bytes": 1383,
+    "sha256": "09d9055b2383c8d4bfc28cbc959b8bf7a0d192271d0b8a4effd2a9fa81a88783"
+  },
+  {
+    "path": "C端内容/流水线输出/校订稿/1000070182.txt",
+    "bytes": 862,
+    "sha256": "e7a38bb7df272a3a3d150eddf22eb6cf19dcd8fb4513e30d4eaa6ab612bb6de9"
+  },
+  {
+    "path": "C端内容/流水线输出/结构分析/1000070192.md",
+    "bytes": 3148,
+    "sha256": "5ae83b05e0249e3fdca910df1d18cc9ad179d67a342b2d8e8b465b31cc415782"
+  },
+  {
+    "path": "C端内容/流水线输出/结构分析/1000070202(1).md",
+    "bytes": 2607,
+    "sha256": "4b7f4599f9d1951678298f99809745692ccf3a6335e54353288a02da18d2f87c"
+  },
+  {
+    "path": "C端内容/流水线输出/结构分析/1000070182.md",
+    "bytes": 1840,
+    "sha256": "826e6438c73025f9ab9b2d933f9b1f6d8ebac01a7a6438a109c8dd5cce5d2e72"
+  },
+  {
+    "path": "C端内容/流水线输出/结构分析/1000066867.md",
+    "bytes": 2164,
+    "sha256": "acd35379e92b0e5afc825583a702a81e9342e849fc998228019cf6b337e0efc3"
+  },
+  {
+    "path": "C端内容/流水线输出/结构分析/1000070184.md",
+    "bytes": 2860,
+    "sha256": "08fb1e7a92e05dcd57c34b16931166ba2472c01c0339c179a572cf253bdc7f04"
+  },
+  {
+    "path": "C端内容/流水线输出/结构分析/1000069734(2).md",
+    "bytes": 2069,
+    "sha256": "73cd9516fdbe85f201e8e74d2549e87cc495edc52680dc42e6afa501a9186b78"
+  },
+  {
+    "path": "C端内容/流水线输出/结构分析/1000070178.md",
+    "bytes": 2336,
+    "sha256": "f65f62a354a08ee3a503ad9eb5c566b07fab2d5f3144086b84f1be5ca7035ae0"
+  },
+  {
+    "path": "Notion同步/README.md",
+    "bytes": 459,
+    "sha256": "a36d7d206eb86a0d3492b540aa1270d7802b422406cccdf3cac473a01e258e63"
+  },
+  {
+    "path": "Notion同步/知识页面/害羞男生_浅金发形象改造_最终定稿--3fe7e10b.md",
+    "bytes": 1424,
+    "sha256": "508cd38f3ba23115d6192cec87e23c0a2e895406db63cc795d7a8e6eaaef4091"
+  },
+  {
+    "path": "Notion同步/知识页面/视频学习与成长--3fe7e10b.md",
+    "bytes": 2051,
+    "sha256": "9d1354ed490191f32e8e2ee1f8e6fd2db33697132cf65dea48b48874e25f6626"
+  },
+  {
+    "path": "Notion同步/知识页面/2026-10-12_个人记忆与项目资料备份--3fd7e10b.md",
+    "bytes": 16978,
+    "sha256": "b6d60e29b8fc957e373732f0f4ce5a1a5d87f38dff73f3f1a7b28b328bc21fed"
+  },
+  {
+    "path": "Notion同步/知识页面/C端文稿精准产出标准--3fd7e10b.md",
+    "bytes": 3742,
+    "sha256": "4495da823c4d4e5a79eb4ca62af51f32e1e1e1833fae9b77e8686acd059b4b36"
+  },
+  {
+    "path": "Notion同步/知识页面/发型设计判断体系--3fd7e10b.md",
+    "bytes": 1475,
+    "sha256": "119f6b70e37dcfabeb261d541717ea4541b3302c4986ae709b0dc3e2304b570c"
+  },
+  {
+    "path": "Notion同步/知识页面/2026-10-19_设计到揭晓的衔接_纠错复盘--3fe7e10b.md",
+    "bytes": 4147,
+    "sha256": "ca9db3cba3c823c43c57953c8bb21b99670673893ccb5f9b79dce2393aa0641b"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9直播切片工作流--3fd7e10b.md",
+    "bytes": 1921,
+    "sha256": "a9292c68e45957165e54a81b5b3aa67fb996999f770cb0c5f936c55d4d86cf48"
+  },
+  {
+    "path": "Notion同步/知识页面/C端原视频画面核验与文稿迁移_2026-10-19--3fd7e10b.md",
+    "bytes": 7157,
+    "sha256": "9245bb0420f70d0f5a95e5268df8e64e0dc9a059cfe9c9f9bc4fad2078ba900a"
+  },
+  {
+    "path": "Notion同步/知识页面/最终汇总_自动草案--3fe7e10b.md",
+    "bytes": 1231,
+    "sha256": "9e2a1061f2f72f7a4dab1849b6f0fe609f443000a1a7b7d691cffc889f41414b"
+  },
+  {
+    "path": "Notion同步/知识页面/C端视频创作规则--3fd7e10b.md",
+    "bytes": 1877,
+    "sha256": "427c11644cbd11810b602edfe02b33cec8dfb4de83f78a7910d9c0bd916ed001"
+  },
+  {
+    "path": "Notion同步/知识页面/1000070192--3fe7e10b.md",
+    "bytes": 3148,
+    "sha256": "5ae83b05e0249e3fdca910df1d18cc9ad179d67a342b2d8e8b465b31cc415782"
+  },
+  {
+    "path": "Notion同步/知识页面/AGENTS--3fe7e10b.md",
+    "bytes": 1817,
+    "sha256": "724bda2bccb92014ba5bfbb3690d2aded477896083a802a95cfc9a8f0ba3cdbc"
+  },
+  {
+    "path": "Notion同步/知识页面/1000070178--3fe7e10b.md",
+    "bytes": 2336,
+    "sha256": "f65f62a354a08ee3a503ad9eb5c566b07fab2d5f3144086b84f1be5ca7035ae0"
+  },
+  {
+    "path": "Notion同步/知识页面/C端视频全量核对与分析交接_2026-10-19--3fd7e10b.md",
+    "bytes": 5813,
+    "sha256": "e6616d52842ce83cec4e93cb5f16fa2fcf7bb5391d87e62fdfa5059344cfb02b"
+  },
+  {
+    "path": "Notion同步/知识页面/2026-10-19_逐次纠错审计索引_23项--3fe7e10b.md",
+    "bytes": 5147,
+    "sha256": "78efbfe8c4ba2a8d38e53ac17de5b3da5cc99945d2816b3b053d95d5fb0c3afd"
+  },
+  {
+    "path": "Notion同步/知识页面/乖巧男生｜慵懒卷发形象改造｜最终定稿（2026-10-23）--4017e10b.md",
+    "bytes": 1034,
+    "sha256": "1e0525692476899b68891d20a28346ffcd7cd9b8c660e3c03bd7a89488309366"
+  },
+  {
+    "path": "Notion同步/知识页面/害羞男生｜浅金发形象改造｜最终定稿--3fe7e10b.md",
+    "bytes": 1344,
+    "sha256": "d4623db69f040ba86e7c58bb307b33b509ed83ff66fd39c54633bdde95a4d731"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9_七条视频_台词时间段索引--3fd7e10b.md",
+    "bytes": 11157,
+    "sha256": "39f21b5f7e5821e00d80afacb3cee1f356f06dfe29088063e5e10cf662a5e0fd"
+  },
+  {
+    "path": "Notion同步/知识页面/音画输入同步状态--3fe7e10b.md",
+    "bytes": 388,
+    "sha256": "1f5789299cc2fb2727e60c242072eb0e6e2c4746d97d3683b51fb97d141b9b74"
+  },
+  {
+    "path": "Notion同步/知识页面/ChatGPT连接测试--3fd7e10b.md",
+    "bytes": 323,
+    "sha256": "7080c6263a3659bf43f6784bda091d28f3fa5492512f5fff978f33dc7928ee05"
+  },
+  {
+    "path": "Notion同步/知识页面/乖巧男生｜慵懒卷发形象改造｜最终定稿（已发布 2026-10-25）--4017e10b.md",
+    "bytes": 13235,
+    "sha256": "65f56be7cbe52ea4271ceeb1e89cbcdd85500e2196b39880072f69f87adbee8e"
+  },
+  {
+    "path": "Notion同步/知识页面/2026-10-19_浅金发案例_设计到揭晓的衔接纠错--3fe7e10b.md",
+    "bytes": 2586,
+    "sha256": "bc86bd126c33bc858bda404b63498e3192d3f192f1df8846c5f0ab3f2d3013d6"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9_两条新增视频_字幕时间轴与结尾框架--3fe7e10b.md",
+    "bytes": 3288,
+    "sha256": "86db7a230db289486c3463ff1ed2b906b8258a762040d9388da83e5c07287907"
+  },
+  {
+    "path": "Notion同步/知识页面/1000066867--3fe7e10b.md",
+    "bytes": 2164,
+    "sha256": "acd35379e92b0e5afc825583a702a81e9342e849fc998228019cf6b337e0efc3"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9｜七条视频逐句音画分析同步索引--3fe7e10b.md",
+    "bytes": 499,
+    "sha256": "55b21da312324efb3dd369148827d3cfb03c259ae985b28984282d784627b2fb"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9_C端统一创作系统_V2.1_九条证据版--3ff7e10b.md",
+    "bytes": 5776,
+    "sha256": "73b741304a009ec9e65e6670bd12739243fc51ca3b7450ecaba395a33a9643d8"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9_七条视频_ASR核验与结构索引_2026-10-19--3fd7e10b.md",
+    "bytes": 3714,
+    "sha256": "e90b35aa230e2cd7f25170d77933fc8e653635e1bebee04c9c47598dc255f5be"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9_C端文稿素材库与深度分析--3fd7e10b.md",
+    "bytes": 21167,
+    "sha256": "3dfd7f8539033b998919163d05d93fc02f894ad8fc9d5e694ae0a602ba438190"
+  },
+  {
+    "path": "Notion同步/知识页面/iPhone同步测试--3fe7e10b.md",
+    "bytes": 158,
+    "sha256": "941d285deea832e8dae149341a51acd54e13ac3660be1217edea37615b810c3d"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9_C端视频创作系统_整合版_v1--3fe7e10b.md",
+    "bytes": 10196,
+    "sha256": "f004f5d97e94abac11a3bdda60e72f4c349fcd01007dbfbda4633c7607b2846e"
+  },
+  {
+    "path": "Notion同步/知识页面/C端创作纠错｜第二轮：成品整体表达｜2026-10-19--3fe7e10b.md",
+    "bytes": 4018,
+    "sha256": "9477a493e15dfc4da15688a6fcc3479cd46e49c4c3cfb33b2eb6a9a1656133c1"
+  },
+  {
+    "path": "Notion同步/知识页面/2026-10-19_成品整体表达_第二轮纠错--3fe7e10b.md",
+    "bytes": 4128,
+    "sha256": "e7e0dc4a61732de832007b181c04c01c6b28fb4abfd77882092cb860c22bd39f"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9_案例与视频唯一索引_2026-10-19--3fd7e10b.md",
+    "bytes": 3792,
+    "sha256": "bd0e7eca21c787525df702918e259df138e1db678869be2e2ff787e6bb69d75f"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9_七条视频_同步索引--3fe7e10b.md",
+    "bytes": 883,
+    "sha256": "7d16aee89919b01c4fb5ceec0e7f32aca1a132b266180a8ade64ffdb9a440605"
+  },
+  {
+    "path": "Notion同步/知识页面/资料边界与待补充--3fd7e10b.md",
+    "bytes": 1028,
+    "sha256": "cd819e4e7076196e045ec337bae91d45cb899646091e7914eab56823b9ac59d2"
+  },
+  {
+    "path": "Notion同步/知识页面/害羞男生_浅金发形象改造_当前工作版本_2026-10-19--3fe7e10b.md",
+    "bytes": 1421,
+    "sha256": "49bdb37bf1b7b47be5304437f2775971d15931ee9b7ea0262e6ce8a265ad7454"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9_创作系统逆向研究_第一版--3fd7e10b.md",
+    "bytes": 5452,
+    "sha256": "a455a50103df1e43acec770b12e7a393a224f0a8d0517a385e66604334ea9bb0"
+  },
+  {
+    "path": "Notion同步/知识页面/1000070182--3fe7e10b.md",
+    "bytes": 1840,
+    "sha256": "826e6438c73025f9ab9b2d933f9b1f6d8ebac01a7a6438a109c8dd5cce5d2e72"
+  },
+  {
+    "path": "Notion同步/知识页面/个人定位与成长路线--3fd7e10b.md",
+    "bytes": 1425,
+    "sha256": "1a59594993fe121af6cab824897a731ae83ff78fb109900708431bb8f8a0bc66"
+  },
+  {
+    "path": "Notion同步/知识页面/害羞男生｜浅金发改造｜当前工作版本（结尾已确认）--3fe7e10b.md",
+    "bytes": 1359,
+    "sha256": "30d07349c5d4cb8beb85cb3f608371c40eff496e01f8195e125f2e76eb0474cf"
+  },
+  {
+    "path": "Notion同步/知识页面/知识库总览--3fd7e10b.md",
+    "bytes": 2907,
+    "sha256": "2d29dd498607e5d0cf1d4d9ac5621e140d774bcc4c0957c59cf1bde2f0b17279"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9 C端视频创作系统｜整合版 v1.0--3fe7e10b.md",
+    "bytes": 1182,
+    "sha256": "9a7597e4020f5ccf685a1bd5e56d74941bf11948a1984132f5e319bc0b856c79"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9独立创作体系与产出验收--3fd7e10b.md",
+    "bytes": 5537,
+    "sha256": "daa568399b583a15a928dce440b87d4e50be08c734cc1f34b1cc9f17f8ff1a2a"
+  },
+  {
+    "path": "Notion同步/知识页面/每日复盘与90天行动--3fd7e10b.md",
+    "bytes": 1247,
+    "sha256": "c72fb7f9112c39499a2610065d3062bbb99fd2cbeb875f1e21b71e9804898c89"
+  },
+  {
+    "path": "Notion同步/知识页面/素材查漏补缺与独立归档_2026-10-19--3fd7e10b.md",
+    "bytes": 3757,
+    "sha256": "8c398acce86a49514f3fb60899f533a968eb7305b92516b544a3de2b087550e4"
+  },
+  {
+    "path": "Notion同步/知识页面/黑桃9_第二轮原片核验_金角社交改造与金发参考--3fd7e10b.md",
+    "bytes": 5368,
+    "sha256": "ee3c87ab6955ff8fe5bdcc04458969f92228da4b5c5e5cbbb3bd6279dc3fc700"
+  },
+  {
+    "path": "Notion同步/知识页面/1000070184--3fe7e10b.md",
+    "bytes": 2860,
+    "sha256": "08fb1e7a92e05dcd57c34b16931166ba2472c01c0339c179a572cf253bdc7f04"
+  },
+  {
+    "path": "Notion同步/知识页面/1000070202(1)--3fe7e10b.md",
+    "bytes": 2607,
+    "sha256": "4b7f4599f9d1951678298f99809745692ccf3a6335e54353288a02da18d2f87c"
+  },
+  {
+    "path": "Notion同步/知识页面/第四条｜两年前约定｜浅金发改造｜正式文稿（唯一主入口）--3fe7e10b.md",
+    "bytes": 1899,
+    "sha256": "791c822e6a38cecd9bfba05c71448e1d15f094661d4851dc55b73b06d188957d"
+  },
+  {
+    "path": "Notion同步/知识页面/1000069734(2)--3fe7e10b.md",
+    "bytes": 2069,
+    "sha256": "73cd9516fdbe85f201e8e74d2549e87cc495edc52680dc42e6afa501a9186b78"
+  },
+  {
+    "path": "Notion同步/知识页面/跨领域视频学习总纲--3fd7e10b.md",
+    "bytes": 2945,
+    "sha256": "637e861b73f20df7c5a0fa513f45df0074fbc4e559f69c46c60630e4d2983833"
+  },
+  {
+    "path": "Notion同步/数据库/每日执行复盘/2026-10-18｜执行复盘--3fd7e10b.md",
+    "bytes": 750,
+    "sha256": "c53ce18c3fd0cdb52881e63b3d84085dd53a9935cae0bc732fc312418f1355f0"
+  },
+  {
+    "path": "Notion同步/数据库/视频生产总表/Untitled--3fd7e10b.md",
+    "bytes": 284,
+    "sha256": "ad777ed70537fd3114b2171457002170f0986cd8c70a8e35592c5b6c6ddbea3a"
+  },
+  {
+    "path": "资料归档/2026-10-12_个人记忆与项目资料备份.md",
+    "bytes": 16978,
+    "sha256": "b6d60e29b8fc957e373732f0f4ce5a1a5d87f38dff73f3f1a7b28b328bc21fed"
+  },
+  {
+    "path": "资料归档/C端统一创作系统_2026-11-08整理前完整快照.md",
+    "bytes": 289843,
+    "sha256": "3e8d49b22a9c00e0fe5f1612c23dc34a22101ee2ce459f31f338928dd2dac6d4"
+  },
+  {
+    "path": "资料归档/资料边界与待补充.md",
+    "bytes": 1028,
+    "sha256": "cd819e4e7076196e045ec337bae91d45cb899646091e7914eab56823b9ac59d2"
+  }
+]
