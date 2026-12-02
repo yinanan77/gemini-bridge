@@ -11,7 +11,7 @@
   - 不保证 iOS App 后台/挂起期间持续运行；
   - 不宣称零成本（消耗现有 Pro 订阅包含额度，不开启付费加购或账单变更；额度不可用即停并报告）。
 - **人工介入前提**：首次或偶发会话失效、账号风控、人机验证（如 `Verify your account to continue.` / CAPTCHA / 2FA）时，需人工在官方页面完成验证；工具不会绕过验证、不会提取 Cookie/Token、不会解除禁用按钮、不会调用未公开接口。
-- **有界单次执行**：`validate` / `submit` / `status` / `collect` 均执行有界动作后立即退出，内置**无轮询循环、无 `sleep`**；如需等待，由 GPT 在 Minis shell 层显式间隔后再次调用 `status`。
+- **有界单次执行**：`validate` / `submit` / `status` / `collect` 均执行有界动作后立即退出，文字任务不轮询；附件提交期间有界等待上传控件和资源完成；如需等待，由 GPT 在 Minis shell 层显式间隔后再次调用 `status`。
 - **绝不持久保存 `tab_id`**：本地日志只保存官方 `conversation_url`、各 `attempt` 状态、错误与哈希；每次调用动态发现官方标签页或按 `--tab-id <数字ID>` 临时指定。
 - **状态目录与并发安全**：`--state-dir` 本身及其下的 `jobs/`、`collected/` 路径严禁使用符号链接（拒绝跟随 symlink 写入外部路径），临时文件使用随机名 + `O_EXCL|O_NOFOLLOW` + `fsync` 原子替换，并对同一 `task_id` 使用非阻塞文件锁（`fcntl.flock`）防止并发写冲突。
 
@@ -127,3 +127,13 @@ iOS Minis 挂起或网络中断可能导致 `submit` 在点击发送后超时，
 3. 遇到退出码 `3` 时，由人工或 GPT 在官方页面确认是否确实未发送：
    - 若确认已发送，等待完成并用 `status`/`collect` 接续；
    - 若确认未发送且需重新派发，请推进到 `attempt + 1`（保留上一轮不确定记录），避免同一 attempt 产生歧义。
+
+## 图片与完整视频怎样派给 Gemini
+
+1. 将原图和原视频放在主控可读取的位置。部署时把 `bridge_media.py` 和 `minis_gemini_bridge.py` 放在同一目录，沿用已经连接到 Antigravity 项目的 Google 账号及 GitHub 权限。
+2. 工作窗口说“派给 Gemini”，附上原文件和任务。主控在本地任务 JSON 中加入 `"attachments": ["素材/照片.jpg", "素材/视频.mp4"]`，相对路径以该 JSON 所在目录为基准。沿用原有 `task_id`、验收条件及允许写入的交付路径。
+3. Minis 运行 `python3 bridge/minis_gemini_bridge.py submit --contract task.json`。桥接将原始字节无损封装，自动上传到**当前 Antigravity 项目**的 Resources 后派单。工作模式可用同一桥接模块的 `archives` 生成资源包，在 Project Settings → Add Resource → Upload Files 选择这些包，等资源上传完成后向同项目发送脚本生成的任务。两端使用同一份任务快照和回执格式。
+4. 主控运行原有的 `status` 和 `collect --contract task.json`。Gemini 在项目执行环境重组完整文件，核对字节数和 SHA-256，以附件顺序写回 `attachment_receipts`，并回报画面或声音判断。主控独立核对结果。文件抵达和内容分析分别验收。
+5. 原件保留在该项目资源中，同项目其他会话也可读取。完成后可在项目设置移除自己的资源。GitHub 快照仅记录附件类型、字节数和摘要。任务描述、交付和分析结果也需要保密时，请使用私有任务仓库。项目已有文件会占用资源配额，每个上传包最多 8 MiB，项目合计最多 50 个文件和 100 MiB。容量不足时报告具体阻塞。
+
+首次测试可用一张自制图及一段带声音的短视频，在问题中隐去标准答案。要求 Gemini 给出图形、画面先后及音轨特征，并核对回传的两个文件摘要。

@@ -79,7 +79,10 @@ FORBIDDEN_FILENAMES = {
     "credentials.json",
 }
 FORBIDDEN_SUFFIXES = (".pem", ".key", ".p12", ".pfx")
+import bridge_media
+
 ALLOWED_CONTRACT_KEYS = {
+    "attachments",
     "schema_version",
     "repository",
     "task_id",
@@ -503,6 +506,12 @@ def validate_contract_dict(raw: Any) -> Dict[str, Any]:
         "acceptance": acceptance,
     }
 
+    if "attachments" in raw:
+        try:
+            canonical["attachments"] = bridge_media.validate(raw["attachments"])
+        except ValueError as exc:
+            raise ValidationError("invalid_attachments", str(exc)) from exc
+
     if "notes" in raw:
         notes = raw["notes"]
         if not isinstance(notes, str) or "\x00" in notes or len(notes) > 8000:
@@ -561,7 +570,18 @@ def load_and_validate_contract(contract_path: str) -> Dict[str, Any]:
     except OSError as exc:
         raise ValidationError("contract_read_error", f"Failed to read contract: {exc}") from exc
     parsed = loads_json_strict(raw_text, "malformed_json", "contract")
-    return validate_contract_dict(parsed)
+    sources = []
+    if isinstance(parsed, dict) and isinstance(parsed.get("attachments"), list):
+        items = parsed["attachments"]
+        if items and all(isinstance(item, str) for item in items):
+            sources = [path.parent / item for item in items]
+            try:
+                parsed["attachments"] = [bridge_media.describe(source) for source in sources]
+            except (OSError, ValueError) as exc:
+                raise ValidationError("invalid_attachments", str(exc)) from exc
+    validated = validate_contract_dict(parsed)
+    validated["attachment_sources"] = sources
+    return validated
 
 
 def build_snapshot_document(validated: Dict[str, Any]) -> str:
@@ -657,6 +677,8 @@ def build_gemini_prompt(validated: Dict[str, Any]) -> str:
         "7. Commit and push only authorized files and result.json to the same job branch. No PR, no merge, no force push, no other repos, no credential/env output, no billing/credit changes, no global config or background services.",
         "8. Use included Pro quota only; if blocked, record status='blocked' or report concisely.",
     ]
+    if validated["contract"].get("attachments"):
+        lines.append(bridge_media.INSTRUCTIONS)
     return "\n".join(lines)
 
 
@@ -2214,6 +2236,11 @@ def validate_result_manifest(raw_text: str, validated_contract: Dict[str, Any]) 
             f"result.json status must be one of {sorted(ALLOWED_RESULT_STATUSES)}.",
         )
 
+    attachments = validated_contract.get("contract", {}).get("attachments", [])
+    if status == "completed" and attachments:
+        if parsed.get("attachment_receipts") != [item["sha256"] for item in attachments]:
+            raise ValidationError("attachment_receipt_mismatch", "Missing or incorrect ordered attachment receipts")
+
     summary = parsed["summary"]
     if not isinstance(summary, str) or not summary.strip():
         raise ValidationError("invalid_result_summary", "result.json summary must be a non-empty string.")
@@ -2839,6 +2866,12 @@ def cmd_submit(
         )
 
         try:
+            if validated["contract"].get("attachments"):
+                try:
+                    bridge_media.upload(browser, tab_id, project_url, validated["contract"]["repository"],
+                                        validated["contract"]["attachments"], validated["attachment_sources"])
+                except (OSError, ValueError, TimeoutError) as exc:
+                    raise BrowserError("attachment_upload_failed", str(exc)) from exc
             focus_env = browser.eval_js(tab_id, JS_FOCUS_SELECT_ALL)
             focus_parsed = focus_env.get("parsed")
             if not isinstance(focus_parsed, dict) or not focus_parsed.get("ok"):
