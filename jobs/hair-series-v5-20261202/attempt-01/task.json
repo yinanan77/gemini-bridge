@@ -1,0 +1,29 @@
+{
+  "acceptance": [
+    "FRAMEWORK将共通逻辑、黑桃约会6条、黑桃其他人物、思远三类独立路径正确分层，6条实际逐项并排比较有源锚点，不拿约会母版当所有视频统一顺序。",
+    "MOTHER保留18格标题/原句/槽位/承接逐字0diff，定位约会系列高智感单篇；补系列变式选择而非强套所有案例。",
+    "TRIAL为完整约会系列豹纹路径演练，沿原主题不再编挑衣拎袋故事，造型事实无新增，BODY锁句颜色换成浅金恰一次，尾句句法通顺。",
+    "C06/1000070192依用户确认思远、与C09关系待复核；六条作者沿用旧库、本轮未原片全核，未编新统计数量。",
+    "verify.py可--input-dir执行，指定原文位置锚点检查、母版0diff、层级完整、锁句/链接/输入hash，checks记录真实通过失败及未验证；不以机检宣称传播或审美有效。",
+    "只写6允许产物及任务result，不改inputs/旧文件/数据库/配置；交付可供用户复审的全文不是已认可定稿。"
+  ],
+  "allowed_write_paths": [
+    "series-v5-20261202/CHANGES.md",
+    "series-v5-20261202/FRAMEWORK.md",
+    "series-v5-20261202/MOTHER.md",
+    "series-v5-20261202/TRIAL.md",
+    "series-v5-20261202/checks.json",
+    "series-v5-20261202/verify.py"
+  ],
+  "attempt": 1,
+  "base_branch": "main",
+  "contract_sha256": "712c0a54bcb7e20fdeaaee297f3401d19668bfafecc4813856c6e8cd68ca8222",
+  "goal": "先完整阅读 inputs/hair-series-v5-20261202/BRIEF.md，以及同目录BASE_FRAMEWORK.md BASE_MOTHER.md BASE_TRIAL.md AUTHOR_SERIES_INDEX.md SOURCES.json。BRIEF是主控完整任务与验收规格，必须按其具体层级/6条对照/三份全文/作者纠正/验证范围执行。用户要求再整理待入库框架，不发布，不重新仿造万能模板。产出允许路径内三份完整中文候选FRAMEWORK/MOTHER/TRIAL、CHANGES和标准库可复验verify.py/checks.json。别简化成提纲、别偷换主题、C06确认思远不能归黑桃；系列候选不是原片作者已全核。独立任务不修改输入和原用户库，只用Pro现有额度不额外付费。最后实际执行自测，失败自行修复，再按桥接约定result格式交付。",
+  "job_branch": "gpt-gemini/jobs/hair-series-v5-20261202",
+  "notes": "完整BRIEF在本仓inputs目录，材料仅本任务必要且用户授权。不要读取其它私库/凭证，不要要求用户再填表或问是否继续。",
+  "repository": "yinanan77/gemini-bridge",
+  "result_snapshot_path": "jobs/hair-series-v5-20261202/attempt-01/result.json",
+  "schema_version": 1,
+  "task_id": "hair-series-v5-20261202",
+  "task_snapshot_path": "jobs/hair-series-v5-20261202/attempt-01/task.json"
+}
