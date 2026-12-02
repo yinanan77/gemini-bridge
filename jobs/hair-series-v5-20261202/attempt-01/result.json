@@ -1,0 +1,41 @@
+{
+  "task_id": "hair-series-v5-20261202",
+  "attempt": 1,
+  "contract_sha256": "712c0a54bcb7e20fdeaaee297f3401d19668bfafecc4813856c6e8cd68ca8222",
+  "status": "completed",
+  "summary": "按作者与系列分层重构完成待入库候选全文（仅供用户复审，不是已认可定稿，未改用户库与inputs）：FRAMEWORK.md 明确区分层0共通叙事逻辑、层1黑桃约会系列6条文稿候选逐项并排比较与主干例外、层2黑桃其他人物改造（03-07）、层3思远独立路径（C06西装长版、温义飞动作后置、灰裤与黑色多轮自演）；MOTHER.md 逐字0-diff保留基线18格标题/原句/槽位/承接，收窄为高智感原稿01单篇母版并补6条变量选择索引与C08-C11连续片段变式；TRIAL.md 保留约会系列豹纹主线与造型事实边界，微压首段并修正尾句“整套就是耐心”句法主干，BODY锁句“颜色换成浅金”恰1次；CHANGES.md 完整映射旧模块并归档历史纠偏、归属纠正与未验证边界；verify.py 纯标准库支持--input-dir独立复验，首轮自测暴露C10原句省略前缀后已修复，最终10/10机检项通过且在checks.json明示5项未验证与非审美/传播有效声明。",
+  "artifacts": [
+    "series-v5-20261202/CHANGES.md",
+    "series-v5-20261202/FRAMEWORK.md",
+    "series-v5-20261202/MOTHER.md",
+    "series-v5-20261202/TRIAL.md",
+    "series-v5-20261202/checks.json",
+    "series-v5-20261202/verify.py"
+  ],
+  "tests": [
+    {
+      "command": "python3 -m py_compile series-v5-20261202/verify.py && python3 series-v5-20261202/verify.py --input-dir inputs/hair-series-v5-20261202 --write-checks",
+      "run": "initial_before_fix",
+      "passed": 8,
+      "failed": 1,
+      "unverified": 5,
+      "notes": "Caught missing verbatim prefix in C10 anchor dating_05_a2 inside FRAMEWORK.md; recorded in checks.json history and fixed."
+    },
+    {
+      "command": "python3 -m py_compile series-v5-20261202/verify.py && python3 series-v5-20261202/verify.py --input-dir inputs/hair-series-v5-20261202 --write-checks && python3 -m json.tool series-v5-20261202/checks.json > /dev/null",
+      "run": "final_after_fix",
+      "passed": 10,
+      "failed": 0,
+      "unverified": 5,
+      "notes": "All 10 automated checks passed (input hashes, deliverables, 6-case table, 29 exact source-position anchors including C10/C11 subtitle-column-only, MOTHER 18-cell 0-diff, 4-layer attribution rules, TRIAL BODY lock/anti-drift/syntax/fact bounds, 36 valid local links, CHANGES traceability, governance boundaries)."
+    },
+    {
+      "command": "python3 /home/antigravity/yinanan77/gemini-bridge/series-v5-20261202/verify.py --input-dir /home/antigravity/yinanan77/gemini-bridge/inputs/hair-series-v5-20261202",
+      "run": "portable_cwd_check",
+      "passed": 10,
+      "failed": 0,
+      "unverified": 5,
+      "notes": "Verified portable --input-dir execution from /home/antigravity outside repo root."
+    }
+  ]
+}

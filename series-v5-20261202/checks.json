@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "task_id": "hair-series-v5-20261202",
+  "generated_at": "2026-12-02T07:03:00.192597+00:00",
+  "input_dir": "/home/antigravity/yinanan77/gemini-bridge/inputs/hair-series-v5-20261202",
+  "output_dir": "/home/antigravity/yinanan77/gemini-bridge/series-v5-20261202",
+  "non_claim_notice": "Automated checks verify structural completeness, exact source-position anchors, 0-diff mother cells, lock-phrase count, link integrity, and input hashes ONLY. They do NOT verify spoken audio, author identity on original video, aesthetic quality, or communication/retention effectiveness.",
+  "input_hashes": {
+    "AUTHOR_SERIES_INDEX.md": "a34b5656294231309a18a7d0ecd215c4b9328f5c184b61ee4dc1b4fa5f48a546",
+    "BASE_FRAMEWORK.md": "7f91fdd207c01f064a1c27daf9ed07a867c6dabc602a80cbf116dfba1b2d23de",
+    "BASE_MOTHER.md": "8c3322abe62cafc3f7142659c4867bc9939b474a7f3033331d54e00a36f61338",
+    "BASE_TRIAL.md": "5f0322aa8a17740851a2ca988004411a711535396f62a10ac8d3cf10ca74cf59",
+    "BRIEF.md": "63b4911ea9b70e584847e13f42b283f25a9af7fb1e96fe37b0a9e0bf6f4ed364",
+    "SOURCES.json": "da56d0460709ea28fbc11825b5b359b7a417c28b5305229574d40b25ef168a4f"
+  },
+  "summary": {
+    "total_automated_checks": 10,
+    "passed": 10,
+    "failed": 0,
+    "unverified_count": 5,
+    "overall_automated_status": "pass"
+  },
+  "checks": [
+    {
+      "id": "input_hashes_unchanged",
+      "category": "integrity",
+      "status": "pass",
+      "details": {
+        "checked_files": 6,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "required_markdown_deliverables_exist",
+      "category": "deliverables",
+      "status": "pass",
+      "details": {
+        "missing": []
+      }
+    },
+    {
+      "id": "heitao_dating_6_cases_complete",
+      "category": "content_structure",
+      "status": "pass",
+      "details": {
+        "row_count": 6,
+        "issues": []
+      }
+    },
+    {
+      "id": "source_position_anchors",
+      "category": "evidence_anchors",
+      "status": "pass",
+      "details": {
+        "total_anchors": 29,
+        "verified_anchors": 29,
+        "failures": [],
+        "note": "Checked against exact line/segment ranges in SOURCES.json (C10/C11 subtitle column only)."
+      }
+    },
+    {
+      "id": "mother_18_cells_zero_diff",
+      "category": "mother_integrity",
+      "status": "pass",
+      "details": {
+        "base_cell_count": 18,
+        "new_cell_count": 18,
+        "cell_diffs": [],
+        "scope_and_variant_issues": []
+      }
+    },
+    {
+      "id": "framework_layers_and_attribution",
+      "category": "attribution_and_layers",
+      "status": "pass",
+      "details": {
+        "checked_markers": 23,
+        "missing_markers": []
+      }
+    },
+    {
+      "id": "trial_body_and_boundaries",
+      "category": "trial_quality_and_bounds",
+      "status": "pass",
+      "details": {
+        "body_lock_count": 1,
+        "outside_lock_count": 0,
+        "issues": []
+      }
+    },
+    {
+      "id": "relative_links_valid",
+      "category": "links",
+      "status": "pass",
+      "details": {
+        "valid_links": 36,
+        "bad_links": []
+      }
+    },
+    {
+      "id": "changes_completeness",
+      "category": "traceability",
+      "status": "pass",
+      "details": {
+        "checked_markers": 9,
+        "missing_markers": []
+      }
+    },
+    {
+      "id": "boundaries_and_completeness",
+      "category": "governance",
+      "status": "pass",
+      "details": {
+        "chinese_char_counts": {
+          "FRAMEWORK.md": 10814,
+          "MOTHER.md": 5781,
+          "TRIAL.md": 2247,
+          "CHANGES.md": 2903
+        },
+        "issues": []
+      }
+    }
+  ],
+  "unverified_items": [
+    {
+      "item": "原片连续原声逐字听审",
+      "status": "unverified",
+      "reason": "本轮仅读既有文本层（原稿附录、校订转写、抽帧字幕、机器转写），所有疑字原样保留，未复听原声。"
+    },
+    {
+      "item": "黑桃约会6条及其他条目逐条原片作者核验",
+      "status": "unverified",
+      "reason": "仅 C06/1000070192 经用户 2026-11-27 11:38 确认归思远；其余条目沿用原库归属，本轮未逐条原片核作者。"
+    },
+    {
+      "item": "C06 与 C09 旧库同人成品关系",
+      "status": "unverified",
+      "reason": "本轮未重核两片成品关联，保持待复核状态，不反向推导作者归属或断言互抄。"
+    },
+    {
+      "item": "未展开正文的历史索引条目（C02-C05 及 S01-S05/S10/S11）",
+      "status": "unverified",
+      "reason": "本任务输入包未展开这些条目完整正文，仅按台账归层留档。"
+    },
+    {
+      "item": "钩子吸引力、口播流畅度、留存、完播、咨询、成交与审美有效性",
+      "status": "unverified",
+      "reason": "自动校验仅覆盖结构、位置锚点、母版0-diff、锁句、链接与输入哈希，严禁以机检通过宣称传播或审美有效；需交由用户复审与真实发布验证。"
+    }
+  ],
+  "semantic_self_review": {
+    "performed": true,
+    "disclaimer": "人工语义自检仅用于排查逻辑、语病、主题偏移与归属边界，不代替用户认可，也不证明传播或审美有效。",
+    "notes": [
+      "FRAMEWORK.md 首屏即明确四步路由（共通判断→作者/系列→选同类母版→适配素材），并彻底分离层0共通逻辑、层1黑桃约会6条并排对照与主干例外、层2黑桃其他人物03-07、层3思远C06/温义飞/灰裤与黑色多轮。",
+      "MOTHER.md 逐字0-diff保留18格，作用域收窄至高智感原稿01单篇，新增6条变量选择索引与C08/C09/C10/C11连续片段变式，未将思远C06列为黑桃母版。",
+      "TRIAL.md 保持约会系列豹纹主线，未回潮挑衣拎袋偏题故事；首段从44字微压至38字无新增剧情；尾句修正“整套就是耐心”病句主干为“人看着像很难管，却透着愿意陪她多逛两家店的耐心”，语意通顺且无新增造型事实。",
+      "CHANGES.md 完整映射所有旧模块到新层级并归档旧版重复失败史，列明归属纠正、阅读清单与真实未完成项。"
+    ]
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-02T07:01:38.696734+00:00",
+      "overall_automated_status": "fail",
+      "passed": 8,
+      "failed": 1,
+      "failed_check_ids": [
+        "source_position_anchors"
+      ]
+    },
+    {
+      "timestamp": "2026-12-02T07:03:00.192597+00:00",
+      "overall_automated_status": "pass",
+      "passed": 10,
+      "failed": 0,
+      "failed_check_ids": []
+    }
+  ]
+}
