@@ -1,0 +1,26 @@
+{
+  "acceptance": [
+    "Return actual result in project conversation and generic receipt in Git."
+  ],
+  "allowed_write_paths": [
+    "receipts/image-check-20261209.json"
+  ],
+  "attachments": [
+    {
+      "bytes": 110820,
+      "extension": ".webp",
+      "sha256": "19b4af159c99ba5d0b34f5a9b5ab4a00e16ca1158c3514ed177f8a783573081d"
+    }
+  ],
+  "attempt": 1,
+  "base_branch": "main",
+  "contract_sha256": "483c927778525d3d9bedc39b66a2613a27b83f794fb8a924e68a7623116edb57",
+  "goal": "Inspect the attached original privately in this project. Return a Chinese visual description only in conversation. No image bytes, file name, descriptions or identifying details in GitHub. Publish only a generic completion receipt and measured hash.",
+  "job_branch": "gpt-gemini/jobs/image-check-20261209",
+  "repository": "yinanan77/gemini-bridge",
+  "result_snapshot_path": "jobs/image-check-20261209/attempt-01/result.json",
+  "schema_version": 1,
+  "task_id": "image-check-20261209",
+  "task_snapshot_path": "jobs/image-check-20261209/attempt-01/task.json"
+}
+
