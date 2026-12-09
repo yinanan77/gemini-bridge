@@ -1,0 +1,19 @@
+{
+  "acceptance": [
+    "Return actual result in project conversation and generic receipt in Git."
+  ],
+  "allowed_write_paths": [
+    "receipts/framework-check-20261209.json"
+  ],
+  "attempt": 1,
+  "base_branch": "main",
+  "contract_sha256": "bb459d85940bdbfba9038f06889d231e4d1dfbdab8034e5dfc0fe56d9efeca19",
+  "goal": "Read the source files bridge/WORKFLOW.md on workflow/gpt-gemini-v1 and inputs/hair-publish-20261203/FRAMEWORK.md plus MOTHER.md on gpt-gemini/jobs/hair-publish-v5-20261203. Return in conversation two short Chinese summaries clearly distinguishing the AI orchestration framework and the barber content creation framework. Only publish a minimal completion receipt.",
+  "job_branch": "gpt-gemini/jobs/framework-check-20261209",
+  "repository": "yinanan77/gemini-bridge",
+  "result_snapshot_path": "jobs/framework-check-20261209/attempt-01/result.json",
+  "schema_version": 1,
+  "task_id": "framework-check-20261209",
+  "task_snapshot_path": "jobs/framework-check-20261209/attempt-01/task.json"
+}
+
