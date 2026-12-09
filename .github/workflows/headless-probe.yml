@@ -12,9 +12,9 @@ jobs:
         run: |
           curl -fsSL https://antigravity.google/cli/install.sh -o "$RUNNER_TEMP/install-agy.sh"
           bash "$RUNNER_TEMP/install-agy.sh"
-      - name: Request and verify a fresh remote response
+      - name: Request and verify a fresh headless response
         run: |
           nonce=$(openssl rand -hex 12)
-          "$HOME/.local/bin/agy" --remote-agent --project 561adc82-06e6-4c8c-862f-3ac493b947c1 -p "Reply only with $nonce" --output-format json < /dev/null > "$RUNNER_TEMP/response.json"
+          "$HOME/.local/bin/agy" -p "Reply only with $nonce" --output-format json < /dev/null > "$RUNNER_TEMP/response.json"
           jq -e --arg n "$nonce" '(.status == "SUCCESS") and (.response | contains($n)) and (.conversation_id | length > 0)' "$RUNNER_TEMP/response.json"
           jq '{status, conversation_id}' "$RUNNER_TEMP/response.json"
