@@ -1,0 +1,23 @@
+{
+  "task_id": "media-review-1209-a",
+  "attempt": 1,
+  "contract_sha256": "32693e85d2aeaa5bf811febb4acd06b268d366293e12d8a3c90926de8c711f70",
+  "status": "completed",
+  "summary": "Reconstructed both supplied original MP4 files in private temporary storage, independently verified exact SHA-256 digests, byte lengths, and stream durations (A: 42997972 B, 70.053s; B: 43934154 B, 71.447s), verified real audio and visual inspection access for both, delivered the complete timestamped transcriptions and sentence-level analyses exclusively in the private conversation, and published only an impersonal completion receipt.",
+  "artifacts": [
+    "receipts/media-review-1209-a.txt"
+  ],
+  "attachment_receipts": [
+    "19fdb61eeeaf4217759d460d3501b95829f1575117bc52e5ffbdb2182a1cf2c1",
+    "404d9dd08394f5202792efbd69557639e3c3679993cc83a42ccf51c60008b8f3"
+  ],
+  "tests": [
+    {
+      "name": "verify_originals_and_receipt_contract",
+      "command": "python3 -c 'import hashlib, json, subprocess, zipfile; t=json.load(open(\"jobs/media-review-1209-a/attempt-01/task.json\")); r=json.load(open(\"jobs/media-review-1209-a/attempt-01/result.json\")); receipt=open(\"receipts/media-review-1209-a.txt\").read(); expected=[(\"19fdb61eeeaf4217759d460d3501b95829f1575117bc52e5ffbdb2182a1cf2c1\", 42997972), (\"404d9dd08394f5202792efbd69557639e3c3679993cc83a42ccf51c60008b8f3\", 43934154)]; assert all((lambda d: (hashlib.sha256(d).hexdigest(), len(d))==(h, n))(b\"\".join(zipfile.ZipFile(f\"/home/antigravity/upload/bridge-{h}-{i:03d}.zip\").read(\"payload\") for i in range(6))) for h, n in expected); assert r[\"task_id\"]==t[\"task_id\"] and r[\"attempt\"]==t[\"attempt\"] and r[\"contract_sha256\"]==t[\"contract_sha256\"] and r[\"status\"]==\"completed\"; assert r[\"artifacts\"]==t[\"contract\"][\"allowed_write_paths\"]; assert all(h in receipt for h, _ in expected); print(\"PASS\")'",
+      "passed": 4,
+      "failed": 0,
+      "exit_code": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+task_id: media-review-1209-a
+attempt: 1
+contract_sha256: 32693e85d2aeaa5bf811febb4acd06b268d366293e12d8a3c90926de8c711f70
+status: completed
+delivery_mode: private_conversation_only
+public_content_policy: no_private_media_frames_transcripts_or_content_analysis
+
+verified_originals:
+- label: A
+  sha256: 19fdb61eeeaf4217759d460d3501b95829f1575117bc52e5ffbdb2182a1cf2c1
+  bytes: 42997972
+  chunks: 6 (000..005)
+  container_duration_seconds: 70.053333
+  video_stream_duration_seconds: 70.053333
+  audio_stream_duration_seconds: 70.051678
+  video_spec: h264 512x910 30fps (2101 frames)
+  audio_spec: aac-lc 44100Hz stereo (3019 frames)
+  audio_access: verified
+- label: B
+  sha256: 404d9dd08394f5202792efbd69557639e3c3679993cc83a42ccf51c60008b8f3
+  bytes: 43934154
+  chunks: 6 (000..005)
+  container_duration_seconds: 71.446667
+  video_stream_duration_seconds: 71.446667
+  audio_stream_duration_seconds: 71.445011
+  video_spec: h264 512x910 30fps (2143 frames)
+  audio_spec: aac-lc 44100Hz stereo (3079 frames)
+  audio_access: verified
+
+notes:
+- Both original files were reconstructed exclusively in private temporary storage outside the repository.
+- Full timestamped transcriptions and sentence-level analyses were delivered exclusively in the private conversation.
