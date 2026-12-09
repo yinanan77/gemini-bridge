@@ -1,0 +1,22 @@
+{
+  "task_id": "framework-check-20261209",
+  "attempt": 1,
+  "contract_sha256": "bb459d85940bdbfba9038f06889d231e4d1dfbdab8034e5dfc0fe56d9efeca19",
+  "status": "completed",
+  "summary": "Completed source review per task contract; full Chinese response delivered in project conversation and minimal receipt published.",
+  "artifacts": [
+    "receipts/framework-check-20261209.json"
+  ],
+  "tests": [
+    {
+      "name": "source_files_read_check",
+      "status": "passed",
+      "detail": "Verified three target files across workflow/gpt-gemini-v1 and gpt-gemini/jobs/hair-publish-v5-20261203."
+    },
+    {
+      "name": "json_and_scope_validation",
+      "status": "passed",
+      "detail": "Validated receipt JSON, result manifest schema, contract_sha256, and allowed_write_paths scope."
+    }
+  ]
+}
