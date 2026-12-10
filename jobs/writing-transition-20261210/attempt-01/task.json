@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "repository": "yinanan77/gemini-bridge",
+  "task_id": "writing-transition-20261210",
+  "attempt": 1,
+  "goal": "Review a privately supplied writing transition using the full narrative context; return the creative answer only in the private project conversation.",
+  "base_branch": "main",
+  "allowed_write_paths": [
+    "reports/writing-transition-check.txt"
+  ],
+  "acceptance": [
+    "Return creative text in the project conversation, not the public repository.",
+    "Public artifact contains only a generic completion checklist, no source or draft text."
+  ],
+  "contract_sha256": "e14f6dc0db93d77d8f36e31bbd34924ff248ec05ac0d2d23fcba5856d3afde78"
+}
