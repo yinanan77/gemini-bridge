@@ -1,0 +1,11 @@
+Task ID: writing-transition-20261210
+Attempt: 1
+Status: completed
+
+Generic Completion Checklist:
+[x] Task contract read and verified (contract_sha256 matched).
+[x] Privately supplied writing context and constraints reviewed in full.
+[x] Three independent transition variants produced and delivered only in the private project conversation.
+[x] One recommended variant selected and inserted into the full text for private review without modifying other sections.
+[x] Privacy boundary verified: no source text, analysis, or generated copy written to the public repository.
+[x] Allowed write paths and result manifest schema verified.
