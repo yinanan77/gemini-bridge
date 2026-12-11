@@ -1,0 +1,21 @@
+name: Live Gemini 4 Neon High check
+on:
+  push:
+    branches: ['gpt-gemini/realtime-neon-20261212']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Antigravity CLI
+        run: |
+          curl -fsSL https://antigravity.google/cli/install.sh -o "$RUNNER_TEMP/install-agy.sh"
+          bash "$RUNNER_TEMP/install-agy.sh"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Verify fresh model response
+        run: python3 bridge/verify_live_neon.py
