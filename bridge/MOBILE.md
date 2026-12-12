@@ -2,6 +2,18 @@
 
 此分支只检查一件事，即指定的 GitHub Codespace 能否通过 Google 个人登录拿到 `gemini-4-neon-high` 的新回复。验证成功后仍需单独接通任务触发、结果回传和附件。脚本不会上传素材，也不会把登录信息写入仓库。
 
+## 在 iPhone 上使用已有的 Codespace
+
+1. 用自己信任的、支持 GitHub Codespaces 的手机终端直接连接已有工作区，选择 `mobile-neon-setup` 分支对应的 Codespace。无需新建机器。第三方终端可能需要额外的 GitHub 授权，请先核对发布者和访问范围。如果不希望给其他应用授权，可用下文的 GitHub CLI 方式。
+2. 新开一个终端，执行下方命令。若不在预期的分支，命令会停下。请先核对工作区。
+
+   ```sh
+   cd /workspaces/gemini-bridge && test "$(git branch --show-current)" = mobile-neon-setup && bash bridge/mobile-setup.sh
+   ```
+
+3. 若显示 `AUTH_REQUIRED`，打开这次命令生成的 Google 链接并用自己的个人账号确认。回到手机终端的 `Paste the authorization code` 提示，粘贴这次的授权码并回车。只在此提示中粘贴，切勿发送到聊天框、普通 Shell 命令行或 GitHub。脚本随后会自动验收。
+4. 若出现 `AUTH_OK`，等待本次模型测试结果。手机端的兼容性需在实际设备上验证。
+
 ## 从一台安卓手机独立登录
 
 在同一部手机的终端和浏览器里完成登录，授权码只交给 Google 官方 `agy`。不依赖远程桌面或跨设备剪贴板。需要可用的 GitHub Codespace、个人 Google 账号和所选模型的权限。Codespace 使用会消耗账户配额，闲置后会停机。
